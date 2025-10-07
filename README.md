@@ -1,1 +1,4 @@
-# CopilotStudio_FluxoConversa
+# Fluxo de conversa no copilot studio.
+
+Aprendi a criar um agente no copilot studio, pude selecionar a opção dele usar IA generativa para respostas, a partir de um gatilho com frases do usuário. Ao utilizar respostas generativas, você pode alterar a base de dados dela, ou até mesmo se você quer utilizá-la 
+de fato. Além disso, podemos modificar a complexidade de resposta e até mesmo o tom dela, afim de entregar respostas por exemplo mais simples e conscissas. Existe também a opção, ao utilizar um resposta generativa, de você fornecer um prompt com frases soltas e também variáveis, possibilitando uma customização da resposta de uma forma que seja a mais eficaz para a sua prática. E caso o usuário se coloque numa situação de fallback, este conteúdo nos ensinou a tratar de como responder estes erros, com mensagens próprias do administrador do agente.
